@@ -27,7 +27,7 @@
   "require": {
     "php": ">=8.2",
     "behat/behat": "^3.10 || 4.x-dev@dev",
-    "league/openapi-psr7-validator": "^0.22",
+    "league/openapi-psr7-validator": "^0.24",
     "macpaw/behat-api-context": "^3.0",
     "nyholm/psr7": "^1.8",
     "psr/http-client": "^1.0",
